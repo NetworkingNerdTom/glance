@@ -67,6 +67,14 @@
   },
   "cities": [
     {
+      "id": "norman",
+      "name": "Norman",
+      "region": "OK",
+      "lat": "35.222",
+      "long": "-97.439",
+      "timezone": "America/Chicago"
+    },
+    {
       "id": "sunnyvale",
       "name": "Sunnyvale",
       "region": "CA",
